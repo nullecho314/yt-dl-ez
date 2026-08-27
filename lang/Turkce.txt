@@ -1,0 +1,27 @@
+Müzik veya video indir
+Oynatma listesi indir
+URL listesi ile indir
+Ayarlar
+YouTube URL'si yapıştırın veya arama terimi yazın...
+🔍️ Ara
+⬇️ İndir!
+Açıklamayı aç
+Başlık
+Kanal
+Sorgula (fetch)
+Klasör seç
+Oynatma listesi başlığı
+Oynatma listesi yazarı
+URL listesi (yeni satır ile ayırın)
+Dosya aç
+Video listesi
+Dil (Language)
+Tarayıcıdan çerezleri çek:
+Qt teması:
+Albüm adının üzerine yaz:
+(İptal etmek için boş bırakın)
+Hakkında
+Sürüm
+Qt hakkında
+GitHub'ıma bakın! (sağ tıklayarak kopyalayın)
+Bu projenin GitHub sayfası (sağ tıklayarak kopyalayın)
