@@ -26,8 +26,8 @@ SUPPORTED_COOKIE_BROWSERS = [
 ]
 
 APP_VERSION = "1.0"
-GITHUB_AUTHOR_URL = "https://github.com/your-username"
-GITHUB_PROJECT_URL = "https://github.com/your-username/youtube-downloader-ez"
+GITHUB_AUTHOR_URL = "https://github.com/nullecho314"
+GITHUB_PROJECT_URL = "https://github.com/nullecho314/yt-dl-ez"
 
 CONFIG_FILENAME = "config.ini"
 LANG_DIRNAME = "lang"
